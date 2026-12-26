@@ -1,5 +1,5 @@
-# My Calls updates
+# Phone updates
 
-The My Calls app downloads its updates from here.
+The Phone app (formerly My Calls) downloads its updates from here.
 
 Made by The Digital Coffee.
