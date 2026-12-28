@@ -4,6 +4,7 @@ Version numbers have three parts: a big change or new design, a new feature, and
 
 | Version | Before | Date |
 |---|---|---|
+| 5.1.0 | – | 2026-12-28 |
 | 5.0.0 | – | 2026-12-28 |
 | 4.0.0 | – | 2026-12-28 |
 | 3.7.0 | – | 2026-12-28 |
