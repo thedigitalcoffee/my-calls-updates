@@ -1,60 +1,61 @@
 # Versions
 
-Version numbers have three parts: a big change or new design, a new feature, and a small improvement. Versions from before 3.7.0 were given new numbers.
+What each version of the Phone app brought, the newest first. Version numbers have three parts: a big change or new design, a new feature, and a small improvement. Versions from before 3.7.0 were given new numbers.
 
-| Version | Before | Date |
-|---|---|---|
-| 5.2.1 | – | 2026-12-29 |
-| 5.2.0 | – | 2026-12-29 |
-| 5.1.3 | – | 2026-12-29 |
-| 5.1.2 | – | 2026-12-29 |
-| 5.1.1 | – | 2026-12-29 |
-| 5.1.0 | – | 2026-12-28 |
-| 5.0.0 | – | 2026-12-28 |
-| 4.0.0 | – | 2026-12-28 |
-| 3.7.0 | – | 2026-12-28 |
-| 3.6.1 | 40.2 | 2026-12-28 |
-| 3.6.0 | 40.1 | 2026-12-27 |
-| 3.5.0 | 40 | 2026-12-27 |
-| 3.4.6 | 39.6 | 2026-12-27 |
-| 3.4.5 | 39.5 | 2026-12-27 |
-| 3.4.4 | 39.4 | 2026-12-27 |
-| 3.4.3 | 39.3 | 2026-12-27 |
-| 3.4.2 | 39.2 | 2026-12-27 |
-| 3.4.1 | 39.1 | 2026-12-27 |
-| 3.4.0 | 39 | 2026-12-27 |
-| 3.3.4 | 38.4 | 2026-12-27 |
-| 3.3.3 | 38.3 | 2026-12-27 |
-| 3.3.2 | 38.2 | 2026-12-27 |
-| 3.3.1 | 38.1 | 2026-12-27 |
-| 3.3.0 | 38 | 2026-12-27 |
-| 3.2.1 | 37.1 | 2026-12-27 |
-| 3.2.0 | 37 | 2026-12-27 |
-| 3.1.1 | 36.1 | 2026-12-27 |
-| 3.1.0 | 36 | 2026-12-27 |
-| 3.0.2 | 35.2 | 2026-12-27 |
-| 3.0.1 | 35.1 | 2026-12-27 |
-| 3.0.0 | 35 | 2026-12-27 |
-| 2.5.2 | 34.2 | 2026-12-27 |
-| 2.5.1 | 34.1 | 2026-12-26 |
-| 2.5.0 | 34 | 2026-12-26 |
-| 2.4.0 | 33 | 2026-12-26 |
-| 2.3.0 | 32 | 2026-12-26 |
-| 2.2.1 | 31.1 | 2026-12-26 |
-| 2.2.0 | 31 | 2026-12-26 |
-| 2.1.0 | 30 | 2026-12-26 |
-| 2.0.0 | 29.1 | 2026-12-26 |
-| 1.9.0 | 29 | 2026-12-26 |
-| 1.8.1 | 28.1 | 2026-12-26 |
-| 1.8.0 | 28 | 2026-12-26 |
-| 1.7.0 | 27 | 2026-12-26 |
-| 1.6.0 | 26 | 2026-12-26 |
-| 1.5.0 | 25 | 2026-12-26 |
-| 1.4.0 | 24 | 2026-12-26 |
-| 1.3.0 | 23 | 2026-12-26 |
-| 1.2.3 | 22.3 | 2026-12-26 |
-| 1.2.2 | 22.2 | 2026-12-26 |
-| 1.2.1 | 22.1 | 2026-12-26 |
-| 1.2.0 | 22 | 2026-12-26 |
-| 1.1.0 | 21 | 2026-12-26 |
-| 1.0.20 | 1.0.17 to 1.0.20 | 2026-12-26 |
+| Version | Date | What's new | Number before |
+|---|---|---|---|
+| 5.2.2 | 2026-12-29 | One press on Update app does everything: it looks, downloads, installs and opens the app again. The version history is on GitHub rather than in the app. | – |
+| 5.2.1 | 2026-12-29 | Merged contacts keep the name from the account that was chosen, also on phones that had marked another name before. The question before a call in an app always shows. | – |
+| 5.2.0 | 2026-12-29 | Calls in every app go the same way: the app opens at the person, a question comes over it, and then it calls. | – |
+| 5.1.3 | 2026-12-29 | The question before a video call comes over the opened chat. Tapping the notification about an update installs it, and shows how far it is. | – |
+| 5.1.2 | 2026-12-29 | Video calls open the chat where an app doesn't start them, and call notes open Samsung Notes or Google Keep on every Save. | – |
+| 5.1.1 | 2026-12-29 | A profile card stays when the picture is changed or deleted, and stands in where there is no picture. Favorites show for a single account, too, and call notes go to Samsung Notes or Google Keep, as you choose. Samsung phones ask before video calls in apps. | – |
+| 5.1.0 | 2026-12-28 | Recordings get louder after the call: quiet voices are brought to the level of the others. Video calls in apps open on their own, or else the chat does. | – |
+| 5.0.0 | 2026-12-28 | A new look with large titles, round buttons and keys. Favorites are added step by step: message, call or video, then the app. SIM numbers without a plus show, too. | – |
+| 4.0.0 | 2026-12-28 | A new call history: favorites as cards that each do one thing, the app and kind of each call and a button to call back. Call notes are files, too. | – |
+| 3.7.0 | 2026-12-28 | Search in the settings, a list of all versions, and version numbers in three parts. | – |
+| 3.6.1 | 2026-12-28 | Merging asks which account's names to keep. | 40.2 |
+| 3.6.0 | 2026-12-27 | Repair flags that were cut in half in the names of contacts. | 40.1 |
+| 3.5.0 | 2026-12-27 | Pictures instead of words, floating buttons, and contacts under their letters. | 40 |
+| 3.4.6 | 2026-12-27 | Recordings of calls in apps play from the call history like others. | 39.6 |
+| 3.4.5 | 2026-12-27 | The volume buttons make recordings louder, and recordings begin when the call is answered. | 39.5 |
+| 3.4.4 | 2026-12-27 | Recordings of calls in apps show in the history and are kept by app, and a plainer side bar. | 39.4 |
+| 3.4.3 | 2026-12-27 | Choosing contacts ends cleanly, and changes to contacts show at once. | 39.3 |
+| 3.4.2 | 2026-12-27 | Recordings listed by contact, and opened with a tap. | 39.2 |
+| 3.4.1 | 2026-12-27 | One plain choice of the SIM for calls, which asks until one is chosen. | 39.1 |
+| 3.4.0 | 2026-12-27 | Profile cards and pictures, always ask for the SIM, and small cards for every question. | 39 |
+| 3.3.4 | 2026-12-27 | SIM names, numbers and colors from the SIM manager, and small cards for choosing a number or SIM. | 38.4 |
+| 3.3.3 | 2026-12-27 | Contact pages that don't blink, questions over the details, and groups as one plain list. | 38.3 |
+| 3.3.2 | 2026-12-27 | Use the sharpest photo that is saved with a contact. | 38.2 |
+| 3.3.1 | 2026-12-27 | Never show another call in place of the one asked for, ask for the SIM first, and recordings by contact. | 38.1 |
+| 3.3.0 | 2026-12-27 | Recordings tab and player, recording from the answer, contact trash, and merging as Samsung does. | 38 |
+| 3.2.1 | 2026-12-27 | Fit every screen as the Fold opens, a filter in place of tabs, the chosen SIM, and accounts with icons. | 37.1 |
+| 3.2.0 | 2026-12-27 | Samsung-style layout, contact pages, speed dial and call alerts. | 37 |
+| 3.1.1 | 2026-12-27 | Round buttons on the call screen and in Recents. | 36.1 |
+| 3.1.0 | 2026-12-27 | Neutral colors, colored call arrows, and the Recents menu, caller information and duplicates like Samsung's. | 36 |
+| 3.0.2 | 2026-12-27 | Start the divider in the middle and let it move both ways. | 35.2 |
+| 3.0.1 | 2026-12-27 | Center the caller in large text, in the phone's own font. | 35.1 |
+| 3.0.0 | 2026-12-27 | New main screens and call screen, with call photos, answering with a swipe, and settings in categories. | 35 |
+| 2.5.2 | 2026-12-27 | Play and record calls louder. | 34.2 |
+| 2.5.1 | 2026-12-26 | Swipe contacts straight to messages or a call. | 34.1 |
+| 2.5.0 | 2026-12-26 | Open every setting beside the list on wide screens. | 34 |
+| 2.4.0 | 2026-12-26 | Fit every screen size and offer the services a device has. | 33 |
+| 2.3.0 | 2026-12-26 | Lay out settings for wide screens and edit favorites on a page. | 32 |
+| 2.2.1 | 2026-12-26 | Keep favorites round beside the panel. | 31.1 |
+| 2.2.0 | 2026-12-26 | Connect reminders and notes with Samsung's apps. | 31 |
+| 2.1.0 | 2026-12-26 | Show lists and details side by side on opened foldables. | 30 |
+| 2.0.0 | 2026-12-26 | The app is called Phone, and unsaved WhatsApp numbers can be saved. | 29.1 |
+| 1.9.0 | 2026-12-26 | Keep calls in each app apart from phone calls. | 29 |
+| 1.8.1 | 2026-12-26 | Always show the chosen backup account and its state. | 28.1 |
+| 1.8.0 | 2026-12-26 | Back up encrypted to a chosen Google account. | 28 |
+| 1.7.0 | 2026-12-26 | Keep a Google Drive backup up to date automatically. | 27 |
+| 1.6.0 | 2026-12-26 | Add backup and restore, with recordings. | 26 |
+| 1.5.0 | 2026-12-26 | Add label pages with ringtones, custom reminders and Google services. | 25 |
+| 1.4.0 | 2026-12-26 | Add contact pages, open calls in place, and rebuild the Contacts tab. | 24 |
+| 1.3.0 | 2026-12-26 | Redesign the main screen and add Google contact tools. | 23 |
+| 1.2.3 | 2026-12-26 | Ask for the PIN only to delete recordings. | 22.3 |
+| 1.2.2 | 2026-12-26 | Let repeat callers ring within 5 minutes. | 22.2 |
+| 1.2.1 | 2026-12-26 | Center a bigger call button and number big and small updates apart. | 22.1 |
+| 1.2.0 | 2026-12-26 | Add dual SIM and contact tools, app calls and a true half-screen dialer. | 22 |
+| 1.1.0 | 2026-12-26 | One version number everywhere. | 21 |
+| 1.0.20 | 2026-12-26 | The first versions that update themselves. | 1.0.17 to 1.0.20 |

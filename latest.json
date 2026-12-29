@@ -1,1 +1,1 @@
-{"version": 50201, "name": "5.2.1", "news": "Merged contacts keep the name from the account that was chosen, also on phones that had marked another name before. The question before a call in an app always shows", "size": 7412462}
+{"version": 50202, "name": "5.2.2", "news": "One press on Update app does everything: it looks, downloads, installs and opens the app again. The version history is on GitHub rather than in the app", "size": 7404078}
