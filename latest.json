@@ -1,1 +1,1 @@
-{"version": 50200, "name": "5.2.0", "news": "Calls in every app go the same way: the app opens at the person, a question comes over it, and then it calls", "size": 7405514}
+{"version": 50201, "name": "5.2.1", "news": "Merged contacts keep the name from the account that was chosen, also on phones that had marked another name before. The question before a call in an app always shows", "size": 7412462}
