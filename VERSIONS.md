@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 5.3.0 | 2026-12-29 | On phones the lists fill the whole screen, and the bar with the tabs floats over them. | – |
 | 5.2.3 | 2026-12-29 | The question before a call in an app comes every time. Cancelling it or hanging up soon had turned it off. | – |
 | 5.2.2 | 2026-12-29 | One press on Update app does everything: it looks, downloads, installs and opens the app again. The version history is on GitHub rather than in the app. | – |
 | 5.2.1 | 2026-12-29 | Merged contacts keep the name from the account that was chosen, also on phones that had marked another name before. The question before a call in an app always shows. | – |
