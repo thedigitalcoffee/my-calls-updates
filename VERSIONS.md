@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 5.6.0 | 2026-12-30 | Favorites are round, all in view, with the icon of the app that calls and a slider below them. Both sides of an opened foldable are exact halves. | – |
 | 5.5.0 | 2026-12-29 | Recents shows each number once a day, with how many calls there were and how many were missed. | – |
 | 5.4.0 | 2026-12-29 | Recents groups calls that came one after the other, by their real dates, and counts missed calls. Recording starts more reliably when a dialled call is answered. | – |
 | 5.3.5 | 2026-12-29 | The app icon is green. | – |
