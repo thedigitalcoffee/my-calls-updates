@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 6.0.1 | 2026-12-31 | Each storage location shows once, and everything of Samsung as Samsung account. Pictures that contacts share there show in the list. A hand that moves across to take a screenshot no longer starts a call. | – |
 | 6.0.0 | 2026-12-30 | A new look of glass in one dark and one light theme, with a bottom bar that blurs what is behind it. A late tap on the red button no longer opens a message. | – |
 | 5.6.0 | 2026-12-30 | Favorites are round, all in view, with the icon of the app that calls and a slider below them. Both sides of an opened foldable are exact halves. | – |
 | 5.5.0 | 2026-12-29 | Recents shows each number once a day, with how many calls there were and how many were missed. | – |
