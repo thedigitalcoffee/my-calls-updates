@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.1.1 | 2027-01-01 | New versions are noticed within about an hour, and a notification says what is new in them. | – |
 | 7.1.0 | 2027-01-01 | A calmer screen for incoming calls: a larger picture, plain signs, a bigger slider and a smaller Decline. Remind me declines a call and reminds you to call back. | – |
 | 7.0.1 | 2027-01-01 | One design for calls, with voicemail above the answer button, which is higher up. Round pictures in notifications. The call screen setting is under Appearance, without the swipe up or down. | – |
 | 7.0.0 | 2027-01-01 | Three designs for the call screen and five ways to answer. New icons, calls in light too, plain backgrounds, the phone's own colors, and even spacing. The letters beside your contacts stay hidden until you slide along the edge. | – |
