@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.0.0 | 2027-01-01 | Three designs for the call screen and five ways to answer. New icons, calls in light too, plain backgrounds, the phone's own colors, and even spacing. The letters beside your contacts stay hidden until you slide along the edge. | – |
 | 6.1.0 | 2026-12-31 | A filter for spam calls, which works on this phone alone. Profile cards come first on calls and contact pages, and profile pictures stay round. | – |
 | 6.0.1 | 2026-12-31 | Each storage location shows once, and everything of Samsung as Samsung account. Pictures that contacts share there show in the list. A hand that moves across to take a screenshot no longer starts a call. | – |
 | 6.0.0 | 2026-12-30 | A new look of glass in one dark and one light theme, with a bottom bar that blurs what is behind it. A late tap on the red button no longer opens a message. | – |
