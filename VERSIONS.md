@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.2.4 | 2027-01-01 | The contact page has the large picture at the top again, with the round profile picture beside the name. | – |
 | 7.2.3 | 2027-01-01 | On calls, the profile card fills the upper part and goes over into its own blur, with the buttons on it. A large profile picture does the same where there is no card. | – |
 | 7.2.2 | 2027-01-01 | Each number of a contact has a button that makes it the default. | – |
 | 7.2.1 | 2027-01-01 | Glass on calls and contact pages, over the blurred picture of the person. All numbers of a contact are in one list. One of them can be the default, and is then used without asking. | – |
