@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.2.5 | 2027-01-01 | Photos for contacts and for the call background are chosen in the phone's own gallery, rather than from Google Photos. The history of a number lists every missed call by itself, with its own time. Opened foldables have one keypad button, so none covers the calls, and the favorites line up with the list. | – |
 | 7.2.4 | 2027-01-01 | The contact page has the large picture at the top again, with the round profile picture beside the name. | – |
 | 7.2.3 | 2027-01-01 | On calls, the profile card fills the upper part and goes over into its own blur, with the buttons on it. A large profile picture does the same where there is no card. | – |
 | 7.2.2 | 2027-01-01 | Each number of a contact has a button that makes it the default. | – |
