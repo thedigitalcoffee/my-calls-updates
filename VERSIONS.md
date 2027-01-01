@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.2.2 | 2027-01-01 | Each number of a contact has a button that makes it the default. | – |
 | 7.2.1 | 2027-01-01 | Glass on calls and contact pages, over the blurred picture of the person. All numbers of a contact are in one list. One of them can be the default, and is then used without asking. | – |
 | 7.2.0 | 2027-01-01 | The other person is clearer in recordings: full call volume while recording, a test that finds the best microphone setting for your phone, and less hiss in quiet voices. History and Storage are buttons below a contact's details. | – |
 | 7.1.2 | 2027-01-01 | Profile cards come first on full-screen calls, and show on the contact page beside the round profile picture. Notifications and lists only have the picture. The question before a call in another app comes on every phone. Find profile cards in Settings looks for the cards of your phone. | – |
