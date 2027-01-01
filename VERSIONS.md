@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.2.7 | 2027-01-01 | The default number is below the name of a contact, and changes places with another one when that is chosen. A contact can be set as your own profile. On a phone, the recordings of a contact open on the next page. | – |
 | 7.2.6 | 2027-01-01 | Calls in every app are noticed and recorded, whatever the phone's maker tells about them. The recording is now a part of its own, which finds by itself how each phone lets it listen. Recordings without any sound are not kept, and a notification says so. | – |
 | 7.2.5 | 2027-01-01 | Photos for contacts and for the call background are chosen in the phone's own gallery, rather than from Google Photos. The history of a number lists every missed call by itself, with its own time. Opened foldables have one keypad button, so none covers the calls, and the favorites line up with the list. | – |
 | 7.2.4 | 2027-01-01 | The contact page has the large picture at the top again, with the round profile picture beside the name. | – |
