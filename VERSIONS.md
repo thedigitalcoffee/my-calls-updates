@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.2.8 | 2027-01-02 | The spam filter knows the numbers of Indian banks and companies, which can be silenced, and silences telemarketers. It says what kind of spam a call is, such as telemarketing, fraud or a bank. Strangers can be marked as spam while they call. The warning of the carrier shows in its own words, also when it comes a moment after the call. | – |
 | 7.2.7 | 2027-01-01 | The default number is below the name of a contact, and changes places with another one when that is chosen. A contact can be set as your own profile. On a phone, the recordings of a contact open on the next page. | – |
 | 7.2.6 | 2027-01-01 | Calls in every app are noticed and recorded, whatever the phone's maker tells about them. The recording is now a part of its own, which finds by itself how each phone lets it listen. Recordings without any sound are not kept, and a notification says so. | – |
 | 7.2.5 | 2027-01-01 | Photos for contacts and for the call background are chosen in the phone's own gallery, rather than from Google Photos. The history of a number lists every missed call by itself, with its own time. Opened foldables have one keypad button, so none covers the calls, and the favorites line up with the list. | – |
