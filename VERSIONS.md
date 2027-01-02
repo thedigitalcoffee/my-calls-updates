@@ -4,6 +4,7 @@ What each version of the Phone app brought, the newest first. Version numbers ha
 
 | Version | Date | What's new | Number before |
 |---|---|---|---|
+| 7.2.11 | 2027-01-02 | Only phone calls are recorded. Calls in other apps are still noted in the call history, and can be recorded if that is turned on. | – |
 | 7.2.10 | 2027-01-02 | The name and the buttons of a call are in the same places for everyone and on every phone, with or without a large picture, and no part of the screen is empty. Every screen is now measured against the rules in DESIGN.md before each update. | – |
 | 7.2.9 | 2027-01-02 | The buttons of a call are right below the picture, and the free space is at the bottom. | – |
 | 7.2.8 | 2027-01-02 | The spam filter knows the numbers of Indian banks and companies, which can be silenced, and silences telemarketers. It says what kind of spam a call is, such as telemarketing, fraud or a bank. Strangers can be marked as spam while they call. The warning of the carrier shows in its own words, also when it comes a moment after the call. | – |
